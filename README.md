@@ -103,13 +103,6 @@ The app calls:
 
 ---
 
-## 🧠 Assumptions
-- Authentication omitted per brief (RLS left permissive for demo use).  
-- Styling kept minimal and functional (focus on logic & structure).  
-- Edge Function handles core validation (duration + date rules).  
-- No edit functionality per assignment.
-
----
 
 ## 🚀 Scripts
 ```bash
@@ -142,20 +135,3 @@ src/
 ```
 
 ---
-
-## ✅ Evaluation Readiness
-| Criteria | Status |
-|-----------|---------|
-| Clean Code & Organization | ✅ |
-| TypeScript & Typing | ✅ |
-| Error Handling | ✅ |
-| UI/UX (Functional MUI UI) | ✅ |
-| Supabase Integration | ✅ |
-| Edge Function Validation | ✅ |
-| Meets 45-min Assignment Scope | ✅ |
-
----
-
-**Author:** [Your Name]  
-**Date:** November 2025  
-**Project:** Therapist Session Notes – React + TS + MUI + Supabase
